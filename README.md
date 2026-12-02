@@ -61,7 +61,7 @@ A Clear All Slicers button is also included to reset the applied filters.
 
 ## 📸 Dashboard Preview
 
-![Healthcare Analytics Dashboard](Healthcare_Dashboard_IMG.png)
+![Healthcare Analytics Dashboard](Healthcare_Dahboard_IMG.png)
 
 ## 💡 Key Learnings
 
